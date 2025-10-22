@@ -13,11 +13,11 @@ from . import agents
 
 
 gym.register(
-    id="Template-Isaac-So101-v0",
+    id="Isaac-Reach-SO101-v0",
     entry_point="isaaclab.envs:ManagerBasedRLEnv",
     disable_env_checker=True,
     kwargs={
-        "env_cfg_entry_point": f"{__name__}.isaac_so101_env_cfg:IsaacSo101EnvCfg",
+        "env_cfg_entry_point": f"{__name__}.reach_env_cfg:SO101ReachEnvCfg",
         "skrl_cfg_entry_point": f"{agents.__name__}:skrl_ppo_cfg.yaml",
     },
 )
